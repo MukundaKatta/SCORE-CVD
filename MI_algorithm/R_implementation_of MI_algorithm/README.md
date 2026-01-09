@@ -218,7 +218,7 @@ This algorithm may not be suitable for surgical or intervention trials with less
 - *Laura Sherlock, BHF Data Science Centre*
 
 ## 11. Contact details 
-Should you have any suggestions for improvements of the algorithm and/or the related documentation, or should you have any questions, please email the BHF Health Data Science team at bhfdsc_hds@hdruk.ac.uk 
+Should you have any suggestions for improvements of the algorithm and/or the related documentation, or should you have any questions, please email the BHF Health Data Science team at bhfdsc_hds@hdruk.ac.uk .
 <br>
 <br>
 <br>
